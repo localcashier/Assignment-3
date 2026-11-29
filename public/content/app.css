@@ -51,13 +51,7 @@ main p {
     background-color: aliceblue;
 }
 
-/* Add / Edit Workout Forms */
-form {
-    background-color: beige;
-    border-left: 5px solid tan;
-    padding: 20px 25px;
-    border-radius: 4px;
-}
+
 
 form label {
     font-weight: bold;
