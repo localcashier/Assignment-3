@@ -2,6 +2,8 @@
 
 An online workout directory web application built for Web and Script Programming, using Node.js, Express, EJS, and MongoDB Atlas. Users can view logged workouts, add new exercises, edit existing entries, and delete workouts with a confirmation prompt.
 
+live cloud deployment link : https://assignment-3-so1z.onrender.com/ 
+
 ## Features
 - Splash home page with shared header and footer
 - Public workout directory displaying all exercises stored in MongoDB
