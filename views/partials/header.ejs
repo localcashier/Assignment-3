@@ -1,0 +1,63 @@
+<!-- views/partials/header.ejs -->
+<!-- Shared header and navigation bar using local Bootstrap 5 and Font Awesome -->
+<!-- Third-party stylesheets: Bootstrap 5 (https://getbootstrap.com/) and Font Awesome (https://fontawesome.com/) --> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | Prakash Fitness </title>
+
+  <!-- Local Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="/bootstrap/dist/css/bootstrap.min.css" />
+  <!-- Local Font Awesome CSS -->
+  <link rel="stylesheet" href="/@fortawesome/fontawesome-free/css/all.min.css" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="/Content/app.css" />
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+  <!-- Shared Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="/">
+        <i class="fa-solid fa-dumbbell me-2 text-primary"></i>Prakash Fitness
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <!-- Home Link -->
+          <li class="nav-item">
+            <% if (title == "Home" || title == "Home") { %>
+              <a class="nav-link active" aria-current="page" href="/"><i class="fa-solid fa-house fa-lg me-1"></i> Home</a>
+            <% } else { %>
+              <a class="nav-link" href="/"><i class="fa-solid fa-house fa-lg me-1"></i> Home</a>
+            <% } %>
+          </li>
+
+          <!-- Workout Directory Link -->
+          <li class="nav-item">
+            <% if (title == "Workout Directory") { %>
+              <a class="nav-link active" aria-current="page" href="/workouts"><i class="fa-solid fa-list-ul fa-lg me-1"></i> Workout Directory</a>
+            <% } else { %>
+              <a class="nav-link" href="/workouts"><i class="fa-solid fa-list-ul fa-lg me-1"></i> Workout Directory</a>
+            <% } %>
+          </li>
+
+          <!-- Add Workout Link -->
+          <li class="nav-item">
+            <% if (title == "Add Workout") { %>
+              <a class="nav-link active" aria-current="page" href="/workouts/add"><i class="fa-solid fa-circle-plus fa-lg me-1"></i> Add Workout</a>
+            <% } else { %>
+              <a class="nav-link" href="/workouts/add"><i class="fa-solid fa-circle-plus fa-lg me-1"></i> Add Workout</a>
+            <% } %>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content Wrapper -->
+  <main class="flex-grow-1">

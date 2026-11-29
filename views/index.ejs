@@ -1,1 +1,27 @@
-d
+<%- include('partials/header') %>
+
+<div class="container mt-4">
+  <div class="row">
+    <div id="left-column" class="col-md-4">
+      <h1>Prakash Fitness</h1>
+      <p><strong>App:</strong> Workout Tracker</p>
+      <p><strong>Built with:</strong> Node.js, Express, EJS, MongoDB</p>
+      <a href="/workouts" class="btn btn-primary mt-2">View Workouts</a>
+      <a href="/workouts/add" class="btn btn-secondary mt-2">Add Workout</a>
+    </div>
+
+    <div id="right-column" class="col-md-8">
+      <article>
+        <h2>About This App</h2>
+        <p>This is a workout directory where you can keep track of your exercises, sets, reps, and weights. You can view all logged workouts, add new ones, edit them, or delete them.</p>
+      </article>
+
+      <article class="mt-4">
+        <h2>Getting Started</h2>
+        <p>Start now and track your workouts to stay in track of your workout progress.</p>
+      </article>
+    </div>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
