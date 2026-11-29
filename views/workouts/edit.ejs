@@ -1,0 +1,50 @@
+<%- include('../partials/header') %>
+
+<div class="container mt-4">
+  <h1>Edit Workout</h1>
+
+  <form action="/workouts/edit/<%= workout._id %>" method="POST">
+    <div class="mb-3">
+      <label>Exercise Name</label>
+      <input type="text" name="exerciseName" class="form-control" value="<%= workout.exerciseName %>" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Muscle Group</label>
+      <select name="muscleGroup" class="form-control" required>
+        <option value="Chest" <%= workout.muscleGroup == 'Chest' ? 'selected' : '' %>>Chest</option>
+        <option value="Back" <%= workout.muscleGroup == 'Back' ? 'selected' : '' %>>Back</option>
+        <option value="Legs" <%= workout.muscleGroup == 'Legs' ? 'selected' : '' %>>Legs</option>
+        <option value="Shoulders" <%= workout.muscleGroup == 'Shoulders' ? 'selected' : '' %>>Shoulders</option>
+        <option value="Arms" <%= workout.muscleGroup == 'Arms' ? 'selected' : '' %>>Arms</option>
+        <option value="Core" <%= workout.muscleGroup == 'Core' ? 'selected' : '' %>>Core</option>
+        <option value="Cardio" <%= workout.muscleGroup == 'Cardio' ? 'selected' : '' %>>Cardio</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label>Sets</label>
+      <input type="number" name="sets" class="form-control" min="1" value="<%= workout.sets %>" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Reps</label>
+      <input type="number" name="reps" class="form-control" min="1" value="<%= workout.reps %>" required>
+    </div>
+
+    <div class="mb-3">
+      <label>Weight (lbs)</label>
+      <input type="number" name="weight" class="form-control" min="0" value="<%= workout.weight %>">
+    </div>
+
+    <div class="mb-3">
+      <label>Notes</label>
+      <textarea name="notes" class="form-control" rows="3"><%= workout.notes %></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a href="/workouts" class="btn btn-secondary">Cancel</a>
+  </form>
+</div>
+
+<%- include('../partials/footer') %>
